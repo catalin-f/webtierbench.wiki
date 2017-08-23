@@ -21,4 +21,4 @@ There is a dependency between those services, in the way that they need to be **
 
 Similarly, siege communicates with uwsgi on the port 8000 so it needs to make sure that this port is open before it starts to launch the requests.
 
-![](https://image.ibb.co/c15wnQ/webtierbench_architecture.png)
+<p align="center">![](https://image.ibb.co/c15wnQ/webtierbench_architecture.png)</p>
