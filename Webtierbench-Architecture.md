@@ -29,6 +29,8 @@ This is the top level diagram of the services and the links between them:
 
 ### Deployment scripts structure
 
+There is a central script, named *deploy*, that actually creates the deployment setup of a specified workload. This script requires a parameter that can be supplied by *-s* or *--s* option
+
 <p align="center">
   <img src="https://image.ibb.co/c15wnQ/webtierbench_architecture.png">
 </p>
