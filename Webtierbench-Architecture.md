@@ -20,6 +20,15 @@ The Django workload is based on [this](https://github.com/Instagram/django-workl
 There is a dependency between those services, in the way that they need to be **run** exactly in this order: memcached, cassandra, uwsgi, siege. Also, uwsgi communicates with cassandra through the port 9042 (which is the default communication port for cassandra), so before uwsgi starts, the port 9042 needs to be open, otherwise uwsgi will throw an error saying that it cannot connect to cassandra.
 
 Similarly, siege communicates with uwsgi on the port 8000 so it needs to make sure that this port is open before it starts to launch the requests.
+
+This is the top level diagram of the services and the links between them:
+
+<p align="center">
+  <img src="https://image.ibb.co/h2E0E5/services_connection.png">
+</p>
+
+## Deployment
+
 <p align="center">
   <img src="https://image.ibb.co/c15wnQ/webtierbench_architecture.png">
 </p>
