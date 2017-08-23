@@ -1,1 +1,1 @@
-TBD
+Currently this setup is not supported. It was planned, but it's development stopped when the project was put on hold. There is an open issue that describes all the things that need to be developed for this deployment type.
