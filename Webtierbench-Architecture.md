@@ -29,7 +29,9 @@ This is the top level diagram of the services and the links between them:
 
 ### Deployment scripts structure
 
-There is a central script, named *deploy*, that actually creates the deployment setup of a specified workload. This script requires a parameter that can be supplied by *-s* or *--s* option
+There is a central script, named **deploy**, that actually creates the deployment setup of a specified workload. This script requires a parameter that can be supplied by **-s** or **--s** option. This parameter is the name of a JSON script that defines the actual workload setup. There are 2 setup files for the django workload (they are located in the /samples directory): **django_single_node.json** and **django_docker_single_node.json**.
+
+The deploy script creates the necessary deployment data and stores it in 2 files: .deployment.json and .deployment.pickle. Those files are used by the run script. 
 
 <p align="center">
   <img src="https://image.ibb.co/c15wnQ/webtierbench_architecture.png">
