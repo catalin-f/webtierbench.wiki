@@ -36,3 +36,9 @@ The deploy script creates the necessary deployment data and stores it in 2 files
 <p align="center">
   <img src="https://image.ibb.co/c15wnQ/webtierbench_architecture.png">
 </p>
+
+### Run script diagram
+
+<p align="center">
+  <img src="https://image.ibb.co/c9Bi1k/run_architecture_1.png">
+</p>
