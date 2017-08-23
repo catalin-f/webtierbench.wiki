@@ -9,7 +9,7 @@
 
 Currently, we support only 2 workloads: **Django** and **Wordpress** and also we support only _single node deployment_.
 
-## Django Workload
+### Django Workload
 
 The Django workload is based on [this](https://github.com/Instagram/django-workload) repository and it consists of 4 different services:
 * [Memcached](https://memcached.org/)
@@ -27,7 +27,7 @@ This is the top level diagram of the services and the links between them:
   <img src="https://image.ibb.co/h2E0E5/services_connection.png">
 </p>
 
-## Deployment
+### Deployment scripts structure
 
 <p align="center">
   <img src="https://image.ibb.co/c15wnQ/webtierbench_architecture.png">
